@@ -1,0 +1,4 @@
+node_modules/
+incomplete_modules/
+dist/
+*.local
